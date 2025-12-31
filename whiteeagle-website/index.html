@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhiteEagle Games</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Inter:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/EL icon.png">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <img src="img/WEG logo.png" alt="WEG Logo">
+                <span>WHITE EAGLE <span class="accent">GAMES</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="#hero">HOME</a>
+                <a href="#about">ABOUT</a>
+                <a href="#games">GAMES</a>
+                <a href="#contact">CONTACT</a>
+                <a href="#launcher">LAUNCHER</a>
+            </div>
+            <div class="nav-auth">
+                <div id="guest-panel">
+                    <button id="loginBtn" class="btn-ghost">LOG IN</button>
+                    <button id="registerBtn" class="btn-primary">SIGN UP</button>
+                </div>
+                <div id="user-panel" style="display: none;">
+
+
+                    <button id="logoutBtn" class="btn-icon" title="Logout">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                            <polyline points="16 17 21 12 16 7"></polyline>
+                            <line x1="21" y1="12" x2="9" y2="12"></line>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <button class="mobile-toggle">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <a href="#hero">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#games">GAMES</a>
+        <a href="#contact">CONTACT</a>
+        <a href="#launcher">LAUNCHER</a>
+    </div>
+
+    <!-- Hero Section -->
+    <header id="hero">
+        <div class="hero-bg">
+            <img src="img/WEG logo.png" alt="Background Logo" class="bg-logo">
+            <div class="overlay"></div>
+        </div>
+        <div class="hero-content fade-in-up">
+            <h1>Bold Ideas <span class="glitch" data-text="Eagle Execution">Eagle Execution</span></h1>
+            <p>Immersive experiences crafted by passion.</p>
+            <div class="cta-group">
+                <a href="#games" class="btn-primary">EXPLORE GAMES</a>
+                <a href="#launcher" class="btn-ghost">GET LAUNCHER</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>SCROLL</span>
+            <div class="mouse"></div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="section-header fade-in">
+            <h2>WHO WE <span class="accent">ARE</span></h2>
+            <div class="line"></div>
+        </div>
+        <div class="about-content fade-in">
+            <p>White Eagle Games (WEG) is an independent development studio that creates games with passion, creativity,
+                and courage. We focus on original ideas, dynamic gameplay, and memorable worlds. Our goal is to create
+                games that evoke emotions, have meaningful storylines, and make players want to return.</p>
+            <p>We're not afraid to experiment – ​​we're inspired by sci-fi, post-apocalyptic, action, and dark
+                atmospheres, but we always add our own touch. We treat every project like a mission: first plan, then
+                execution, with no half-measures. We create games for both single players and cooperative play because
+                we believe that playing together creates the best memories.</p>
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section id="games">
+        <div class="section-header fade-in">
+            <h2>OUR <span class="accent">TITLES</span></h2>
+            <div class="line"></div>
+        </div>
+
+        <div class="games-grid">
+            <!-- Pixel Siege -->
+            <div class="game-card fade-in">
+                <div class="card-image">
+                    <img src="img/Ikonka.png" alt="Pixel Siege">
+                    <div class="card-overlay"></div>
+                </div>
+                <div class="card-content">
+                    <h3>PIXEL SIEGE</h3>
+                    <p>Survive endless waves in this high-octane top-down shooter.</p>
+                    <button class="btn-primary small play-btn" data-game="Pixel Siege">PLAY NOW</button>
+                </div>
+            </div>
+
+            <!-- Severed -->
+            <div class="game-card fade-in" style="transition-delay: 0.1s;">
+                <div class="card-image">
+                    <img src="img/ICON.jpg" alt="Severed">
+                    <div class="card-overlay"></div>
+                </div>
+                <div class="card-content">
+                    <h3>SEVERED</h3>
+                    <p>A visceral Half-Life inspired survival experience.</p>
+                    <button class="btn-primary small play-btn" data-game="Severed">PLAY NOW</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Launcher Section -->
+    <section id="launcher">
+        <div class="launcher-wrapper fade-in">
+            <div class="launcher-visual">
+                <img src="img/EL icon.png" alt="Eagle Launcher">
+                <div class="glow non-blur"></div>
+            </div>
+            <div class="launcher-info">
+                <h2>EAGLE <span class="accent">LAUNCHER</span></h2>
+                <p id="launcher-text">The central hub for your gaming universe. Auto-updates, community features, and
+                    seamless access to the entire White Eagle catalog.</p>
+                <div class="launcher-actions">
+                    <a href="https://white-eagle-games-studio.itch.io/eaglelauncher" target="_blank"
+                        class="btn-primary large">
+                        DOWNLOAD FOR WINDOWS
+                    </a>
+                </div>
+                <div class="platforms">
+                    <span>WINDOWS 10/11</span>
+                    <span class="separator">•</span>
+                    <span>64-BIT</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="section-header fade-in">
+            <h2>GET IN <span class="accent">TOUCH</span></h2>
+            <div class="line"></div>
+        </div>
+        <div class="contact-content fade-in">
+            <p>For inquiries, support, or just to say hello, reach out to us at:</p>
+            <a href="mailto:whiteeaglegamesstudio@gmail.com" class="contact-email">whiteeaglegamesstudio@gmail.com</a>
+
+            <div class="contact-actions">
+                <a href="https://discord.gg/aSmbQk4MyV" target="_blank" class="btn-primary discord-btn">
+                    JOIN OUR DISCORD
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="img/WEG logo.png" alt="WEG">
+                <p>&copy; 2025 White Eagle Games. All rights reserved.</p>
+            </div>
+            <div class="socials">
+                <!-- Add social icons here if available -->
+            </div>
+        </div>
+    </footer>
+
+    <!-- Auth Modal -->
+    <div id="auth-modal" class="modal">
+        <div class="modal-content glass-panel">
+            <button class="modal-close">&times;</button>
+
+            <div class="auth-tabs">
+                <button class="tab-btn active" data-target="login-form">LOGIN</button>
+                <button class="tab-btn" data-target="register-form">REGISTER</button>
+            </div>
+
+            <!-- Login Form -->
+            <form id="login-form" class="auth-form active">
+                <div class="input-group">
+                    <label>EMAIL</label>
+                    <input type="email" required autocomplete="email">
+                </div>
+                <div class="input-group">
+                    <label>PASSWORD</label>
+                    <input type="password" required autocomplete="current-password">
+                </div>
+                <button type="submit" class="btn-primary full">ENTER</button>
+            </form>
+
+            <!-- Register Form -->
+            <form id="register-form" class="auth-form">
+                <div class="input-group">
+                    <label>EMAIL</label>
+                    <input type="email" required autocomplete="email">
+                </div>
+                <div class="input-group">
+                    <label>PASSWORD</label>
+                    <input type="password" id="reg-password" required autocomplete="new-password">
+                </div>
+                <div class="input-group">
+                    <label>CONFIRM PASSWORD</label>
+                    <input type="password" id="reg-confirm-password" required autocomplete="new-password">
+                </div>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="reg-consent" required>
+                    <label for="reg-consent">I agree to store my email</label>
+                </div>
+                <button type="submit" class="btn-primary full">JOIN US</button>
+            </form>
+
+            <div id="auth-message" class="auth-message"></div>
+        </div>
+    </div>
+
+
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
